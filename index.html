@@ -136,7 +136,7 @@ const PATHS = {
     { id:'export', title:'Export exam attempts', ar:'تصدير محاولات الاختبار', due:'examAR', steps:[
       'Export the attempts from Blackboard Ultra.',
       'Needed for the samples, and for female sections graded by male instructors.'],
-      files:[file('bbExport','Bb Ultra export manual')] },
+      files:[{label:'Bb Ultra exam print manual', url:'https://seuedu-my.sharepoint.com/:b:/g/personal/cci_quality_seu_edu_sa/IQAeJLd6FTjNSqGSD6bdzNkaATzc2DPbQtAJlj6jEHctKXY?e=UK4fQj'}] },
     { id:'upload', title:'Upload my exam files', ar:'رفع ملفات الاختبار', due:'examAR', steps:[
       'Put the Blackboard results and the graded files in your CRN folder: Midterm or Final subfolder.',
       'Keep the Blackboard file name and the original columns – the files are merged later to get the CLO AR.',
@@ -208,11 +208,11 @@ function page(p, n){
 function shelf(){
   const L = [['coordinatorManual','Tawkeed – coordinator manual'],['platformGuide','Tawkeed – quality platform guidelines'],['csInstructions','Course specification instructions'],
     ['icrGuide','ICR & course file guide'],['arGuide','Learning outcomes AR measurement guide'],['arVideo','Video – measuring exam CLO AR'],['overallTemplate','Template – overall CLOs'],
-    ['bbExport','Export attempts from Bb Ultra'],['cloPlo','CLO-PLO lists 2025-2026'],['labList','Courses with lab'],
+    ['cloPlo','CLO-PLO lists 2025-2026'],['labList','Courses with lab'],
     ['qualityCycle','Academic program quality cycle'],['ccManual','Course coordinator’s & committee member’s manual'],['tasks','CCI academic quality tasks (who does what)']];
   return `<div class="card"><div class="crumb">Reference</div><h1>Manuals and files</h1><p class="ar">الأدلة والملفات</p>
     <p class="note" style="margin:0 0 14px">Files open with your university account.</p>
-    <ul class="tl">${L.map(([k,t])=>`<li><a href="${esc(F(k))}" target="_blank" rel="noopener">${t}</a></li>`).join('')}</ul></div>
+    <ul class="tl">${L.map(([k,t])=>`<li><a href="${esc(F(k))}" target="_blank" rel="noopener">${t}</a></li>`).join('')}<li><a href="https://seuedu-my.sharepoint.com/:b:/g/personal/cci_quality_seu_edu_sa/IQAeJLd6FTjNSqGSD6bdzNkaATzc2DPbQtAJlj6jEHctKXY?e=UK4fQj" target="_blank" rel="noopener">Blackboard Ultra exam print – user manual</a></li></ul></div>
     <nav class="nav"><a class="btn sec" href="#/">← Home</a></nav>`;
 }
 
