@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>CCI Quality Guide</title>
+<link rel="icon" href="logo.svg">
+<style>
+:root{--navy:#001c71;--navy2:#0b3aa8;--ink:#0f1b3d;--mute:#4a5573;--line:#cdd5e5;--soft:#f8faff;--bg:#eef1f7;--teal:#10c9c7;--ok:#0d6b4f;--warn:#9a5a00}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Segoe UI",Inter,system-ui,-apple-system,Roboto,Arial,sans-serif}
+a{color:var(--navy)}
+.top{background:#fff;border-bottom:1px solid var(--line)}
+.top .in{max-width:880px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:14px}
+.top img{height:50px}.top .sep{width:1px;height:36px;background:var(--line)}
+.top .t{font-weight:800;color:var(--navy);font-size:18px;text-decoration:none}
+.top .s{font-size:13px;color:var(--mute)}
+.top .home{margin-left:auto;font-size:14px;font-weight:600;text-decoration:none;padding:8px 12px;border-radius:8px}
+.top .home:hover{background:#f3f6fd}
+.bar{height:3px;background:linear-gradient(90deg,#10c9c7,#0080c0,#61269d)}
+main{max-width:880px;margin:0 auto;padding:24px 20px 48px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 1px 3px rgba(15,27,61,.06);padding:clamp(20px,4vw,36px)}
+.crumb{font-size:13px;color:var(--mute);font-weight:600;letter-spacing:.03em;text-transform:uppercase;margin-bottom:10px}
+.track{display:flex;gap:6px;margin:0 0 22px;padding:0;list-style:none}
+.track li{flex:1;height:6px;border-radius:3px;background:#dde3ef}
+.track li.done{background:#8fb3e8}.track li.now{background:var(--navy)}
+h1{font-size:clamp(24px,3.4vw,30px);line-height:1.25;margin:0 0 4px;color:var(--ink)}
+.ar{font-size:18px;color:var(--mute);margin:0 0 16px}
+.due{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;border-radius:999px;padding:6px 14px;background:#fff4e0;color:var(--warn);margin-bottom:18px}
+.due.none{background:#f0f2f7;color:var(--mute);font-weight:600}
+.steps{margin:0 0 24px;padding-left:22px}
+.steps li{margin:6px 0}
+.steps li::marker{color:var(--navy);font-weight:700}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;font-weight:700;font-size:16px;text-decoration:none;border:1px solid var(--navy);background:var(--navy);color:#fff}
+.btn:hover{background:var(--navy2)}
+.btn.sec{background:#fff;color:var(--navy);border-color:#7d89a8;font-weight:600}
+.btn.sec:hover{background:#f3f6fd}
+.files{border-top:1px solid #eef1f8;padding-top:14px}
+.files h2{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);margin:0 0 8px}
+.files ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.files a{display:inline-block;font-size:14px;padding:6px 12px;border:1px solid var(--line);border-radius:8px;text-decoration:none;background:var(--soft)}
+.files a:hover{border-color:var(--navy)}
+.note{font-size:13px;color:var(--mute);margin:10px 0 0}
+.nav{display:flex;justify-content:space-between;gap:12px;margin-top:18px}
+.nav a{min-width:140px}
+.nav .sp{flex:1}
+/* cover */
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:22px 0}
+.door{display:block;text-decoration:none;background:var(--navy);color:#fff;border-radius:14px;padding:22px}
+.door:hover{background:var(--navy2)}
+.door b{display:block;font-size:20px}.door span{font-size:15px;opacity:.9}
+.door.alt{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.door.alt:hover{background:#f3f6fd}
+.tl{list-style:none;margin:0;padding:0;border-top:1px solid #eef1f8}
+.tl li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #eef1f8;font-size:15px}
+.tl a{text-decoration:none;font-weight:600}
+.tl .d{color:var(--warn);font-weight:700;white-space:nowrap}.tl .d.none{color:var(--mute);font-weight:400}
+h2.sec{font-size:15px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em;margin:26px 0 8px}
+.toc{columns:2 260px;margin:0;padding-left:20px}.toc li{margin:4px 0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+main:focus,main:focus-visible{outline:none}
+@media (max-width:560px){.top .s,.top .sep{display:none}.nav a{min-width:0;flex:1}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="in">
+    <img src="logo.svg" alt="Prince Musaid bin Abdulrahman University">
+    <span class="sep" aria-hidden="true"></span>
+    <div><a class="t" href="#/">CCI Quality Guide</a><div class="s">College of Computing and Informatics</div></div>
+    <a class="home" href="#/">Home</a>
+  </div>
+  <div class="bar"></div>
+</header>
+<main id="app" tabindex="-1"></main>
+
+<script src="config.js"></script>
+<script>
+const C = window.GUIDE_CONFIG;
+const F = k => C.filesBase + C.files[k];
+const file = (k, label) => ({ label, url: F(k) });
+const tool = (path, label) => ({ label, url: path, tool: true });
+
+/* ---------- the book: one object per page ---------- */
+const PATHS = {
+  coordinator: { name: 'Coordinator', ar: 'المنسق', pages: [
+    { id:'cs', title:'Course specification', ar:'توصيف المقرر', due:'cs', steps:[
+      'Fill the CS in Tawkeed from this semester’s assessment plan.',
+      'Teaching mode: Hybrid 100%. Contact hours 45 (30 lectures + 15 interactive), or 69 with lab (+ 24 lab).',
+      'Contents: 3 h a week (5 h with lab; weeks 1, 2, 14, 15 = 3 h). Exam weeks = 0 h.',
+      'Assessment: BSc 40 / 20 / 40 (weeks 2–14 / 8 / 16) · MSc 55 / 15 / 30.',
+      'Outcomes: list only the methods you really use – do not repeat one method for every CLO.'],
+      main: {label:'Open CS Review Tool', url:'https://seuedu.sharepoint.com/sites/CCIQualityGuide/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FCCIQualityGuide%2FShared%20Documents%2FTools%2FCourse%20Specification%20Review%20Tool.html&parent=%2Fsites%2FCCIQualityGuide%2FShared%20Documents%2FTools'},  // kept in SharePoint: it holds the CS data
+      files:[file('csInstructions','CS instructions'), file('platformGuide','Tawkeed guidelines (pp. 4–6)'), file('labList','Courses with lab'), file('cloPlo','CLO-PLO lists')] },
+    { id:'share', title:'Share the approved CS', ar:'مشاركة التوصيف المعتمد', due:'cs', steps:[
+      'After the quality team approves the CS, send it to every instructor of the course.',
+      'Instructors teach and assess from this version.'] },
+    { id:'mapping', title:'Link activities to CLOs', ar:'ربط الأنشطة بالمخرجات', due:'mapping', steps:[
+      'Agree with your instructors which activities give the samples (e.g. Assignment 1, project).',
+      'Give each assignment one CLO. Its AR = the Gradebook average of that assignment.',
+      'Quizzes and exams: link every question to its CLO.',
+      'Quizzes are not counted in the CLO AR this semester.'],
+      files:[file('arGuide','AR measurement guide')] },
+    { id:'examar', title:'Exam CLO AR', ar:'قياس مخرجات الاختبارات', due:'examAR', steps:[
+      'Upload the midterm and final result files to the course folder.',
+      'Open the analyzer, add the exam report and the CLO of each question.',
+      'Download the results and share the AR of every CRN with its instructor.'],
+      main: tool('clo-exam-analyzer.html','Open CLO Exam Analyzer'), upload:true,
+      files:[file('arGuide','AR measurement guide (Part 1)'), file('arVideo','Short video')] },
+    { id:'review', title:'Review CRs and samples', ar:'مراجعة تقارير الشعب والعينات', due:'review', steps:[
+      'Open each CRN report in Tawkeed: information is correct and complete.',
+      'Samples: 3 per activity, cover page on each, from the right CRN.',
+      'Approve, or return it with a clear note.'],
+      files:[file('platformGuide','Tawkeed guidelines (pp. 9–12)')] },
+    { id:'icr', title:'Integrated course report', ar:'التقرير المجمع (ICR)', due:'icr', steps:[
+      'Information: campus or branch. Delivery: only topics not covered.',
+      'Results: click “Regenerate Grades” and add one short comment.',
+      'Outcomes: CLO AR = average of the CRN ARs. Target 70% (MSc 75%). Write Achieved / Not Achieved.',
+      'Improvement plan: join the instructors’ recommendations, at least one if a CLO is below target, doable in 3–6 months.'],
+      main: tool('coursework-clo-ar.html','Open Coursework CLO AR'),
+      files:[file('icrGuide','ICR & CF guide')] },
+    { id:'cf', title:'Course file', ar:'ملف المقرر (CF)', due:'cf', steps:[
+      'In “Specification Attachments” upload: final and midterm questions and answers, and the course outline.',
+      'Upload the 3 PDFs from Coursework CLO AR: overall CLO AR, midterm report, final report.',
+      'Each PDF goes in the row with the same name.'],
+      main: tool('coursework-clo-ar.html','Make the 3 PDFs'),
+      files:[file('icrGuide','ICR & CF guide')] }
+  ]},
+  instructor: { name: 'Instructor', ar: 'المدرس', pages: [
+    { id:'link', title:'Link my activities to CLOs', ar:'ربط أنشطتي بالمخرجات', due:'mapping', steps:[
+      'Use the CLO your coordinator gave for each activity.',
+      'One CLO per assignment. Quizzes and exams: link each question.'],
+      files:[file('arGuide','AR measurement guide')] },
+    { id:'export', title:'Export exam attempts', ar:'تصدير محاولات الاختبار', due:'examAR', steps:[
+      'Export the attempts from Blackboard Ultra.',
+      'Needed for the samples, and for female sections graded by male instructors.'],
+      files:[file('bbExport','Bb Ultra export manual')] },
+    { id:'upload', title:'Upload my exam files', ar:'رفع ملفات الاختبار', due:'examAR', steps:[
+      'Put the Blackboard results and the graded files in your CRN folder: Midterm or Final subfolder.',
+      'Keep the Blackboard file name and the original columns – the files are merged later to get the CLO AR.',
+      'Only you and your course coordinator can open it (university login).'], upload:true },
+    { id:'cr', title:'CRN report', ar:'تقرير الشعبة (CR)', due:'cr', steps:[
+      'Click “Save” on every tab before moving on.',
+      'Results: click “Regenerate Grades” and add a short comment.',
+      'Outcomes: exam ARs come from your coordinator. Activity AR = Gradebook average. Target 70% (MSc 75%).',
+      'Improvement plan: at least one recommendation if a CLO is below target.'],
+      main: tool('clo-exam-analyzer.html','My CRN – CLO Exam Analyzer'),
+      files:[file('arGuide','AR guide (Part 2)'), file('overallTemplate','Overall CLOs template')] },
+    { id:'samples', title:'Samples and attachments', ar:'العينات والمرفقات', due:'cr', steps:[
+      '3 samples per activity: high, mid, low – different students, cover page on each.',
+      'Fewer than 3 students: add a note file “This section has only # students”.',
+      'Also upload your CV and generate the attendance.'],
+      main: tool('exam-sample-printer.html','Open Exam Sample Printer'),
+      files:[file('printExtension','UltraExamPrint manual')] },
+    { id:'fix', title:'Fix notes and resubmit', ar:'معالجة الملاحظات', due:'review', steps:[
+      'If your coordinator returns the report, fix the notes in Tawkeed and submit again.'] }
+  ]}
+};
+const DUE_NAMES = {cs:'Course specification', mapping:'Activities linked to CLOs', examAR:'Exam CLO AR', cr:'CRN reports & samples', review:'Review by coordinators', icr:'Integrated course report', cf:'Course file'};
+
+/* ---------- helpers ---------- */
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt = d => d ? new Date(d + 'T12:00:00').toLocaleDateString('en-GB', {weekday:'short', day:'numeric', month:'short', year:'numeric'}) : '';
+const dueChip = k => { const d = C.deadlines[k]; return d ? `<span class="due">Deadline · ${fmt(d)}</span>` : `<span class="due none">Deadline to be announced</span>`; };
+const link = (x, cls) => `<a class="btn ${cls||''}" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`;
+
+function cover(){
+  const tl = Object.keys(DUE_NAMES).map(k => `<li><span>${DUE_NAMES[k]}</span><span class="d ${C.deadlines[k]?'':'none'}">${C.deadlines[k]?fmt(C.deadlines[k]):'to be announced'}</span></li>`).join('');
+  const toc = p => PATHS[p].pages.map((x,i) => `<li><a href="#/${p}/${i+1}">${esc(x.title)}</a></li>`).join('');
+  return `<div class="card">
+    <div class="crumb">${esc(C.semester)}</div>
+    <h1>Quality files, step by step</h1>
+    <p class="ar">ملفات الجودة خطوة بخطوة</p>
+    <div class="doors">
+      <a class="door" href="#/coordinator/1"><b>I am a coordinator</b><span>أنا منسق المقرر · ${PATHS.coordinator.pages.length} steps</span></a>
+      <a class="door alt" href="#/instructor/1"><b>I am an instructor</b><span>أنا مدرس الشعبة · ${PATHS.instructor.pages.length} steps</span></a>
+    </div>
+    <h2 class="sec">This semester’s deadlines</h2><ul class="tl">${tl}</ul>
+    <h2 class="sec">Coordinator steps</h2><ol class="toc">${toc('coordinator')}</ol>
+    <h2 class="sec">Instructor steps</h2><ol class="toc">${toc('instructor')}</ol>
+    <p class="note">Questions: <a href="mailto:${esc(C.contactEmail)}">${esc(C.contactEmail)}</a> · <a href="#/shelf">All manuals and files</a></p>
+  </div>`;
+}
+
+function page(p, n){
+  const P = PATHS[p], x = P.pages[n-1], N = P.pages.length;
+  const track = P.pages.map((_,i) => `<li class="${i+1<n?'done':i+1===n?'now':''}"></li>`).join('');
+  const acts = [];
+  if (x.main) acts.push(link(x.main));
+  if (x.upload && C.uploadUrl) acts.push(link({label:'Open my upload folder', url:C.uploadUrl}, x.main?'sec':''));
+  const files = (x.files||[]).length ? `<div class="files"><h2>Files</h2><ul>${x.files.map(f=>`<li><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.label)}</a></li>`).join('')}</ul></div>` : '';
+  const toolNote = x.main && x.main.tool ? `<p class="note">The tool opens in a new tab. It runs only in your browser – your files are not uploaded or stored anywhere.</p>` : '';
+  const prev = n>1 ? `<a class="btn sec" href="#/${p}/${n-1}">← Back</a>` : `<a class="btn sec" href="#/">← Home</a>`;
+  const next = n<N ? `<a class="btn" href="#/${p}/${n+1}">Next →</a>` : `<a class="btn" href="#/">Done · Home</a>`;
+  return `<div class="card">
+    <div class="crumb">${P.name} · Step ${n} of ${N}</div>
+    <ol class="track" aria-hidden="true">${track}</ol>
+    <h1>${esc(x.title)}</h1><p class="ar">${esc(x.ar)}</p>
+    ${dueChip(x.due)}
+    <ol class="steps">${x.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>
+    ${acts.length?`<div class="actions">${acts.join('')}</div>`:''}
+    ${toolNote}${files}
+  </div>
+  <nav class="nav">${prev}<span class="sp"></span>${next}</nav>`;
+}
+
+function shelf(){
+  const L = [['coordinatorManual','Tawkeed – coordinator manual'],['platformGuide','Tawkeed – quality platform guidelines'],['csInstructions','Course specification instructions'],
+    ['icrGuide','ICR & course file guide'],['arGuide','Learning outcomes AR measurement guide'],['arVideo','Video – measuring exam CLO AR'],['overallTemplate','Template – overall CLOs'],
+    ['bbExport','Export attempts from Bb Ultra'],['printExtension','UltraExamPrint extension manual'],['cloPlo','CLO-PLO lists 2025-2026'],['labList','Courses with lab'],
+    ['qualityCycle','Academic program quality cycle'],['ccManual','Course coordinator’s & committee member’s manual'],['tasks','CCI academic quality tasks (who does what)']];
+  return `<div class="card"><div class="crumb">Reference</div><h1>Manuals and files</h1><p class="ar">الأدلة والملفات</p>
+    <p class="note" style="margin:0 0 14px">Files open with your university account.</p>
+    <ul class="tl">${L.map(([k,t])=>`<li><a href="${esc(F(k))}" target="_blank" rel="noopener">${t}</a></li>`).join('')}</ul></div>
+    <nav class="nav"><a class="btn sec" href="#/">← Home</a></nav>`;
+}
+
+function render(){
+  const [, p, n] = location.hash.replace(/^#\/?/, '#/').split('/');
+  const app = document.getElementById('app');
+  if (PATHS[p] && +n >= 1 && +n <= PATHS[p].pages.length) app.innerHTML = page(p, +n);
+  else if (p === 'shelf') app.innerHTML = shelf();
+  else app.innerHTML = cover();
+  window.scrollTo(0,0); app.focus({preventScroll:true});
+}
+window.addEventListener('hashchange', render);
+document.addEventListener('keydown', e => {
+  if (e.target.closest('input,textarea')) return;
+  const [, p, n] = location.hash.split('/');
+  if (!PATHS[p]) return;
+  if (e.key === 'ArrowRight' && +n < PATHS[p].pages.length) location.hash = `#/${p}/${+n+1}`;
+  if (e.key === 'ArrowLeft' && +n > 1) location.hash = `#/${p}/${+n-1}`;
+});
+render();
+</script>
+</body>
+</html>
