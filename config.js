@@ -6,13 +6,13 @@ window.GUIDE_CONFIG = {
   semester: "202520 – Second Semester 2025/2026",
 
   deadlines: {
-    cs:        "",   // Course specification (coordinators)
-    mapping:   "",   // Activities and exam questions linked to CLOs
-    examAR:    "",   // Exam CLO AR shared with instructors
-    cr:        "",   // CRN reports + samples (instructors)
-    review:    "",   // Coordinators review CRs and samples
-    icr:       "",   // Integrated course report (coordinators)
-    cf:        ""    // Course file attachments (coordinators)
+    cs:        "2027-12-10",   // Course specification (coordinators)
+    mapping:   "2027-12-10",   // Activities and exam questions linked to CLOs
+    examAR:    "2027-12-18",   // Exam CLO AR shared with instructors
+    cr:        "2027-12-19",   // CRN reports + samples (instructors)
+    review:    "2027-12-20",   // Coordinators review CRs and samples
+    icr:       "2027-12-22",   // Integrated course report (coordinators)
+    cf:        "2027-12-23"    // Course file attachments (coordinators)
   },
 
   // Where people upload exam files (university login). Empty = button hidden.
