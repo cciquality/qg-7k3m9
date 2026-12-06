@@ -152,8 +152,7 @@ const PATHS = {
       '3 samples per activity: high, mid, low – different students, cover page on each.',
       'Fewer than 3 students: add a note file “This section has only # students”.',
       'Also upload your CV and generate the attendance.'],
-      main: tool('exam-sample-printer.html','Open Exam Sample Printer'),
-      files:[file('printExtension','UltraExamPrint manual')] },
+      main: tool('exam-sample-printer.html','Open Exam Sample Printer') },
     { id:'fix', title:'Fix notes and resubmit', ar:'معالجة الملاحظات', due:'review', steps:[
       'If your coordinator returns the report, fix the notes in Tawkeed and submit again.'] }
   ]}
@@ -209,7 +208,7 @@ function page(p, n){
 function shelf(){
   const L = [['coordinatorManual','Tawkeed – coordinator manual'],['platformGuide','Tawkeed – quality platform guidelines'],['csInstructions','Course specification instructions'],
     ['icrGuide','ICR & course file guide'],['arGuide','Learning outcomes AR measurement guide'],['arVideo','Video – measuring exam CLO AR'],['overallTemplate','Template – overall CLOs'],
-    ['bbExport','Export attempts from Bb Ultra'],['printExtension','UltraExamPrint extension manual'],['cloPlo','CLO-PLO lists 2025-2026'],['labList','Courses with lab'],
+    ['bbExport','Export attempts from Bb Ultra'],['cloPlo','CLO-PLO lists 2025-2026'],['labList','Courses with lab'],
     ['qualityCycle','Academic program quality cycle'],['ccManual','Course coordinator’s & committee member’s manual'],['tasks','CCI academic quality tasks (who does what)']];
   return `<div class="card"><div class="crumb">Reference</div><h1>Manuals and files</h1><p class="ar">الأدلة والملفات</p>
     <p class="note" style="margin:0 0 14px">Files open with your university account.</p>
